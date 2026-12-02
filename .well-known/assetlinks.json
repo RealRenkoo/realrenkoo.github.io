@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.riffplusplus",
+      "sha256_cert_fingerprints": [
+        "11:68:70:6C:45:14:39:D8:A0:DF:A3:B3:5E:52:71:72:A2:D0:C0:47:D3:FA:4F:F0:44:3A:8A:C7:37:92:71:34"
+      ]
+    }
+  }
+]
